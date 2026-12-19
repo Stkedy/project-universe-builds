@@ -1,15 +1,28 @@
 {
-  "version": "0.12.1",
+  "version": "0.13.0",
   "pck": "game.pck",
-  "size": 270964,
-  "sha256": "14687fe179588323e76596131acdd09cf4546066579297f4118c57a5d16014ba",
+  "size": 295316,
+  "sha256": "0ca11072a50d619364e4b031f9ad6bdb734831b48e8f410e76ff277be99cb6a4",
   "history": [
+    {
+      "version": "0.13.0",
+      "date": "2026-12-19",
+      "title": "Ukládání hry",
+      "changes": [
+        "Hra se sama ukládá každé 3 minuty a při zavření okna.",
+        "V Menu jsou 3 pozice pro vlastní uložení, načtení a tlačítko Nová hra.",
+        "Uloží se úplně všechno: lodě i uprostřed letu nebo skoku, piloti, náklad, trhy, dluh, čas i korporace.",
+        "Po spuštění tě přivítá úvodní obrazovka s tvou korporací: Pokračovat, Načíst hru, Nová hra.",
+        "Animovaná cedulka při ukládání a plynulé zatmění při načítání.",
+        "Nový krok výuky: Ukládání hry."
+      ]
+    },
     {
       "version": "0.12.1",
       "date": "2026-12-19",
       "title": "Korporace",
       "changes": [
-        "Firmy se ve hře nově jmenují korporace (Corporations): založení, horní lišta, Menu i výuka."
+        "Firmy se ve hře nově jmenují korporace: založení, horní lišta, Menu i výuka."
       ]
     },
     {
