@@ -1,9 +1,18 @@
 {
-  "version": "0.9.0",
+  "version": "0.9.1",
   "pck": "game.pck",
-  "size": 194500,
-  "sha256": "650235cd9d971c106f13cea0c7edf78c636adc0500f65ed539253912ef21c930",
+  "size": 195444,
+  "sha256": "fd8637ea95e8f608581110236a5abf55d23cf9c2ae484c318a54e5b54f6ad8bf",
   "history": [
+    {
+      "version": "0.9.1",
+      "date": "2026-12-19",
+      "title": "Rychlejší hledání aktualizací",
+      "changes": [
+        "Hra hledá novou verzi každé 2 minuty a pokaždé, když otevřeš Menu.",
+        "V Menu je tlačítko Zkontrolovat aktualizace."
+      ]
+    },
     {
       "version": "0.9.0",
       "date": "2026-12-19",
