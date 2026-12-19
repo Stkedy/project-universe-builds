@@ -1,9 +1,21 @@
 {
-  "version": "0.8.1",
+  "version": "0.9.0",
   "pck": "game.pck",
-  "size": 178232,
-  "sha256": "23fd7b2b9088dd01e65253471d9d39735c0d63e9d9f42f64aec4fb959a7c48f3",
+  "size": 194500,
+  "sha256": "650235cd9d971c106f13cea0c7edf78c636adc0500f65ed539253912ef21c930",
   "history": [
+    {
+      "version": "0.9.0",
+      "date": "2026-12-19",
+      "title": "Flotila a piloti",
+      "changes": [
+        "V loděnici koupíš další lodě do flotily (Stará kocábka nebo Těžař).",
+        "Na stanici najmeš piloty, každý má hvězdičky dovednosti a denní mzdu.",
+        "Příkaz Těžit automaticky: loď sama těží, prodá rudu za nejlepší cenu, natankuje a vrátí se.",
+        "Panel flotily vlevo nahoře: stav a náklad všech lodí, kliknutím loď vybereš.",
+        "Panel vybraného cíle se po zvolení příkazu sám zavře."
+      ]
+    },
     {
       "version": "0.8.1",
       "date": "2026-12-19",
