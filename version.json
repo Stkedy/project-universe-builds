@@ -1,9 +1,21 @@
 {
-  "version": "0.10.1",
+  "version": "0.11.0",
   "pck": "game.pck",
-  "size": 213356,
-  "sha256": "0e30d5cbfd3f0a9517e9cad772c7a49ed03368b4fe025626c73d4acefb141a40",
+  "size": 244040,
+  "sha256": "a02b8aace50eda3c96a79dc809deb823b1c066383efab18b01a142eceaefe313",
   "history": [
+    {
+      "version": "0.11.0",
+      "date": "2026-12-19",
+      "title": "Galaxie a skokové brány",
+      "changes": [
+        "Dvě nové soustavy: průmyslová Kovadlina s bohatým železem a mrazivá Polárka, která draze kupuje ocel a palivo.",
+        "Skokové brány s vířícím portálem. Loď do brány vletí, natáhne se, zmizí v záblesku a vynoří se v sousední soustavě.",
+        "Rozkazy fungují napříč soustavami: loď si sama naplánuje cestu přes brány. Automatická těžba prodává i v jiných soustavách.",
+        "Mapa galaxie (M): soustavy, trasy a lodě flotily. Levým tlačítkem se podíváš do soustavy, pravým tam pošleš vybranou loď.",
+        "Dva nové kroky výuky: mapa galaxie a skok bránou."
+      ]
+    },
     {
       "version": "0.10.1",
       "date": "2026-12-19",
