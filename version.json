@@ -1,9 +1,21 @@
 {
-  "version": "0.11.0",
+  "version": "0.12.0",
   "pck": "game.pck",
-  "size": 244040,
-  "sha256": "a02b8aace50eda3c96a79dc809deb823b1c066383efab18b01a142eceaefe313",
+  "size": 270708,
+  "sha256": "6e11ccb30dd11f80dd3e377f96adafd4aafd12214dc4ade698f36538d3ea1678",
   "history": [
+    {
+      "version": "0.12.0",
+      "date": "2026-12-19",
+      "title": "Tvoje firma a postava",
+      "changes": [
+        "Při prvním spuštění si založíš firmu: název, logo (tvar, symbol, barvy), své jméno a pixelový portrét.",
+        "Zaměření dává trvalý bonus: Těžař těží o 30 % rychleji, Obchodník dostane o 6 % víc, Pilot létá o 12 % rychleji.",
+        "Logo a název firmy jsou v horní liště, tvůj portrét u lodi, motory září v barvě firmy.",
+        "Každý najatý pilot má vlastní portrét. Ten tvůj občas mrkne.",
+        "Firmu a postavu můžeš kdykoli upravit v Menu. Přibyl krok výuky Tvoje firma."
+      ]
+    },
     {
       "version": "0.11.0",
       "date": "2026-12-19",
