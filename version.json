@@ -1,9 +1,17 @@
 {
-  "version": "0.8.0",
+  "version": "0.8.1",
   "pck": "game.pck",
-  "size": 175268,
-  "sha256": "f757ed4eb651f82a11c9d1d0cab8738ca305a541a0df4b9b7087736f99439481",
+  "size": 178232,
+  "sha256": "23fd7b2b9088dd01e65253471d9d39735c0d63e9d9f42f64aec4fb959a7c48f3",
   "history": [
+    {
+      "version": "0.8.1",
+      "date": "2026-12-19",
+      "title": "Čitelné popisky",
+      "changes": [
+        "Názvy stanic a polí a vyskakující částky jsou ostré i v pixelovém vzhledu."
+      ]
+    },
     {
       "version": "0.8.0",
       "date": "2026-12-19",
