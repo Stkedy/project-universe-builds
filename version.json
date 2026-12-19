@@ -1,9 +1,19 @@
 {
-  "version": "0.13.0",
+  "version": "0.13.1",
   "pck": "game.pck",
-  "size": 295316,
-  "sha256": "0ca11072a50d619364e4b031f9ad6bdb734831b48e8f410e76ff277be99cb6a4",
+  "size": 296612,
+  "sha256": "085a99eea0e5cd17d31c1c74b1be3ef6661041dbf9c53742c71591d01d253f85",
   "history": [
+    {
+      "version": "0.13.1",
+      "date": "2026-12-19",
+      "title": "Automatické tankování",
+      "changes": [
+        "Lodě na automatické těžbě samy tankují, kdykoli stojí u stanice s palivem.",
+        "Když palivo klesne pod polovinu, loď sama doletí na nejbližší stanici s palivem a pak se vrátí těžit.",
+        "S nízkým palivem radši prodává tam, kde může zároveň natankovat."
+      ]
+    },
     {
       "version": "0.13.0",
       "date": "2026-12-19",
