@@ -1,9 +1,17 @@
 {
-  "version": "0.12.0",
+  "version": "0.12.1",
   "pck": "game.pck",
-  "size": 270708,
-  "sha256": "6e11ccb30dd11f80dd3e377f96adafd4aafd12214dc4ade698f36538d3ea1678",
+  "size": 270964,
+  "sha256": "14687fe179588323e76596131acdd09cf4546066579297f4118c57a5d16014ba",
   "history": [
+    {
+      "version": "0.12.1",
+      "date": "2026-12-19",
+      "title": "Korporace",
+      "changes": [
+        "Firmy se ve hře nově jmenují korporace (Corporations): založení, horní lišta, Menu i výuka."
+      ]
+    },
     {
       "version": "0.12.0",
       "date": "2026-12-19",
