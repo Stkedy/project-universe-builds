@@ -1,9 +1,20 @@
 {
-  "version": "0.9.1",
+  "version": "0.10.0",
   "pck": "game.pck",
-  "size": 195444,
-  "sha256": "fd8637ea95e8f608581110236a5abf55d23cf9c2ae484c318a54e5b54f6ad8bf",
+  "size": 212156,
+  "sha256": "5e1b0dfa6c156901e3f5644a5a0201e26c8df8164aab4cab3b89d0a5e02514b4",
   "history": [
+    {
+      "version": "0.10.0",
+      "date": "2026-12-19",
+      "title": "Výuka",
+      "changes": [
+        "Nová výuka vpravo dole vysvětluje krok za krokem těžbu, obchod, kotvení, čas i flotilu.",
+        "Krok se splní sám, jakmile ho uděláš, a důležitá část obrazovky se zlatě zvýrazní.",
+        "S každou novou mechanikou přibudou nové kroky výuky.",
+        "V Menu → Nastavení můžeš výuku skrýt, znovu zapnout nebo projít celou od začátku."
+      ]
+    },
     {
       "version": "0.9.1",
       "date": "2026-12-19",
