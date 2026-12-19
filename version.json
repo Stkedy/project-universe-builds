@@ -1,9 +1,23 @@
 {
-  "version": "0.14.0",
+  "version": "0.15.0",
   "pck": "game.pck",
-  "size": 320984,
-  "sha256": "0acefc665af85d2c9669f0459ef8157c5d98e05c3747697c68328995c872191a",
+  "size": 363764,
+  "sha256": "dc7d5b88e8d80eeea79618071fa237f3d122a71b1bb5502653f9480f97899400",
   "history": [
+    {
+      "version": "0.15.0",
+      "date": "2026-12-19",
+      "title": "Soupeřící korporace",
+      "changes": [
+        "V galaxii podnikají tři AI korporace: Helix Těžba, Nova Obchod a Kryos Industrie. Jejich lodě létají v barvách korporace se značkou nad sebou.",
+        "Soupeři těží a obchodují na stejném trhu jako ty. Kde se hodně prodává, tam cena klesá, takže velká automatická flotila už nevydělává sama od sebe.",
+        "Když se korporaci daří, koupí si další loď. Dozvíš se to ze zprávy z trhu.",
+        "Nový žebříček Korporace (klávesa K): hodnota, počet lodí a graf vývoje všech čtyř korporací.",
+        "Nové vylepšení Tržní skener (2 500 kr. v obchodním přístavu, klávesa T): které pole se nejvíc vyplácí těžit, nejlepší obchody a grafy cen za 30 dní.",
+        "Oprava: loď na automatické těžbě teď vždy nejdřív tankuje. S nízkou nádrží přeruší let na pole i těžbu a palivo koupí i s účtem v mínusu.",
+        "Nové kroky výuky: Soupeřící korporace a Tržní skener."
+      ]
+    },
     {
       "version": "0.14.0",
       "date": "2026-12-19",
