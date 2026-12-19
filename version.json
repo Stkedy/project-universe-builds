@@ -1,9 +1,18 @@
 {
-  "version": "0.10.0",
+  "version": "0.10.1",
   "pck": "game.pck",
-  "size": 212156,
-  "sha256": "5e1b0dfa6c156901e3f5644a5a0201e26c8df8164aab4cab3b89d0a5e02514b4",
+  "size": 213356,
+  "sha256": "0e30d5cbfd3f0a9517e9cad772c7a49ed03368b4fe025626c73d4acefb141a40",
   "history": [
+    {
+      "version": "0.10.1",
+      "date": "2026-12-19",
+      "title": "Lodě se nepřekrývají",
+      "changes": [
+        "Víc lodí na jednom poli těží každá z jiného místa, u stanice kotví vedle sebe.",
+        "Lodě, které se v letu potkají, se plynule rozestoupí a neprolínají se."
+      ]
+    },
     {
       "version": "0.10.0",
       "date": "2026-12-19",
