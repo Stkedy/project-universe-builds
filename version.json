@@ -1,0 +1,83 @@
+{
+  "version": "0.8.0",
+  "pck": "game.pck",
+  "size": 175268,
+  "sha256": "f757ed4eb651f82a11c9d1d0cab8738ca305a541a0df4b9b7087736f99439481",
+  "history": [
+    {
+      "version": "0.8.0",
+      "date": "2026-12-19",
+      "title": "Aktualizace jedním klikem",
+      "changes": [
+        "Hra jako ProjectUniverse.exe.",
+        "Když vyjde nová verze, v horní liště se objeví tlačítko Aktualizovat.",
+        "Po kliknutí se nová verze stáhne, ověří a hra se sama restartuje."
+      ]
+    },
+    {
+      "version": "0.7.0",
+      "date": "2026-12-19",
+      "title": "Menu a historie verzí",
+      "changes": [
+        "Nové menu s informacemi o hře, aktuální verzí a historií změn."
+      ]
+    },
+    {
+      "version": "0.6.0",
+      "date": "2026-12-19",
+      "title": "Pixelový vzhled",
+      "changes": [
+        "Vesmír se kreslí v útulných pixelech s teplou paletou a obrysy.",
+        "Rozhraní zůstává ostré.",
+        "Klávesa P přepíná starý a nový vzhled."
+      ]
+    },
+    {
+      "version": "0.5.0",
+      "date": "2026-12-19",
+      "title": "Ovládání ve stylu EVE",
+      "changes": [
+        "Levé tlačítko vybírá cíl, pravé otevře nabídku příkazů.",
+        "Příkazy Zakotvit, Zahájit těžbu, Přiletět, Leť sem a Zastavit.",
+        "Loď si sama plánuje trasu kolem stanic a polí."
+      ]
+    },
+    {
+      "version": "0.4.0",
+      "date": "2026-12-19",
+      "title": "Kotvení",
+      "changes": [
+        "Obchod, tankování a splácení jen po zakotvení.",
+        "Naváděcí koridor, vplutí do kotviště a odlet couváním."
+      ]
+    },
+    {
+      "version": "0.3.0",
+      "date": "2026-12-19",
+      "title": "Nová těžba",
+      "changes": [
+        "Loď těží z větší dálky.",
+        "Kámen se rozžhaví, popraská a rozpadne, ruda přiletí tažným paprskem.",
+        "Zvuky laseru, praskání, rány a cinkání."
+      ]
+    },
+    {
+      "version": "0.2.0",
+      "date": "2026-12-19",
+      "title": "Animace",
+      "changes": [
+        "Plynulé lety, stopy motorů, vyskakující částky.",
+        "Živé stanice, raketoplány, mlhoviny a úvodní nálet kamery."
+      ]
+    },
+    {
+      "version": "0.1.0",
+      "date": "2026-12-19",
+      "title": "První prototyp",
+      "changes": [
+        "Soustava Hélios se 3 stanicemi a 3 poli.",
+        "Těžba, obchod s měnícími se cenami, palivo, dluh a nákup Těžaře."
+      ]
+    }
+  ]
+}
