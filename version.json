@@ -1,9 +1,24 @@
 {
-  "version": "0.13.1",
+  "version": "0.14.0",
   "pck": "game.pck",
-  "size": 296612,
-  "sha256": "085a99eea0e5cd17d31c1c74b1be3ef6661041dbf9c53742c71591d01d253f85",
+  "size": 320984,
+  "sha256": "0acefc665af85d2c9669f0459ef8157c5d98e05c3747697c68328995c872191a",
   "history": [
+    {
+      "version": "0.14.0",
+      "date": "2026-12-19",
+      "title": "Velké regiony",
+      "changes": [
+        "Galaxie se rozrostla na 8 soustav ve 4 regionech: Jádro Federace, Průmyslový pás, Mrazivý sever a Rudý okraj.",
+        "Každý region je jiný: Jádro platí nejvíc za iridium a ocel, Pás má nejlevnější ocel, Sever levné palivo, Okraj platí za palivo a ocel dvojnásob.",
+        "Nová vzácná surovina iridium. Těží se jen na nebezpečném Rudém okraji a v Jádru se prodává až za 150 kr. za tunu.",
+        "Pět nových soustav: Aurelie s druhou loděnicí, Struska, Ledopád, Pustina a Vrakoviště.",
+        "Neprozkoumané soustavy jsou na mapě s otazníkem. Za první návštěvu platí Federace průzkumnou prémii 500 kr.",
+        "Mapa galaxie ukazuje regiony jako barevné mlhoviny s úrovní bezpečnosti.",
+        "Animovaný nápis při vstupu do nového regionu a při objevení soustavy.",
+        "Nový krok výuky: Regiony galaxie."
+      ]
+    },
     {
       "version": "0.13.1",
       "date": "2026-12-19",
