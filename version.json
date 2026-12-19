@@ -1,9 +1,19 @@
 {
-  "version": "0.15.0",
+  "version": "0.15.1",
   "pck": "game.pck",
-  "size": 363764,
-  "sha256": "dc7d5b88e8d80eeea79618071fa237f3d122a71b1bb5502653f9480f97899400",
+  "size": 364468,
+  "sha256": "d130135a69c07b41f999da7f3a7e8e1f4047bba217d87a3e2ae9cd06fd715d5e",
   "history": [
+    {
+      "version": "0.15.1",
+      "date": "2026-12-19",
+      "title": "Klidnější ceny",
+      "changes": [
+        "Ceny se mění zhruba o polovinu pomaleji: stanice mají trojnásobně velké sklady a k běžné ceně se vracejí pomaleji.",
+        "Jeden prodej nákladu už cenou nehne tolik, přeplnění trhu ale pořád funguje, hlavně když tam prodává víc lodí.",
+        "Uložené hry se samy přepočítají na nové sklady."
+      ]
+    },
     {
       "version": "0.15.0",
       "date": "2026-12-19",
