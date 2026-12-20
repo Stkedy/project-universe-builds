@@ -1,17 +1,20 @@
 {
-  "version": "0.20.1",
+  "version": "0.21.0",
   "pck": "game.pck",
-  "size": 762164,
-  "sha256": "502bee5c26bff72567d665548d7d3c8d53219d06a72009e54d0991eb6cedee23",
+  "size": 795076,
+  "sha256": "78597f039988f2a9e2ca8483b05089ea7e43b3210d5dcfd9d3acb6c124afcc39",
   "history": [
     {
-      "version": "0.20.1",
+      "version": "0.21.0",
       "date": "2026-12-20",
-      "title": "Tvoje loď",
+      "title": "Ocel staví lodě",
       "changes": [
-        "Loď, kterou pilotuješ ty, má před zkratkou korporace zlatou hvězdu ★. Kruh pod loděmi a výrazné značení ostatních lodí jsou pryč.",
-        "Ve flotile a v přehledu má tvoje loď zlatý pruh a značku ▲. Ostatní lodě vypadají jako dřív.",
-        "Dlouhá jména lodí ve flotile a v přehledu se zkrátí třemi tečkami a nepřetékají přes rámeček."
+        "Lodě se stavějí z oceli, křemíku a iridia. Cena v loděnici = práce + materiál, takže když zdraží ocel, zdraží i lodě.",
+        "Nové vylepšení stanice Montážní dok lodí: skluz s jeřáby. V záložce Loděnice na své stanici založíš stavbu lodi a práce stojí jen asi 60 % ceny loděnice.",
+        "Huť dá do doku vlastní ocel sama. Zbytek dovezou tvé lodě, dodávka, nebo nové tlačítko Svézt z vlastních stanic.",
+        "Svézt z vlastních stanic: tvoje nákladní raketoplány přivezou materiál z jiných tvých stanic skoro zadarmo. Funguje i pro staveniště a vylepšení.",
+        "Na skluzu vidíš hologram lodi, který se plní materiálem, drony pak díl po dílu svaří trup a hotová loď se zvedne, zapne motory a doletí do flotily.",
+        "Nový krok výuky: Ocel staví lodě."
       ]
     }
   ]
