@@ -1,9 +1,22 @@
 {
-  "version": "0.15.3",
+  "version": "0.16.0",
   "pck": "game.pck",
-  "size": 367492,
-  "sha256": "9c90f275ac11ae08c96124d13f0fa35527ed591f49a8f851939edcb56bd35766",
+  "size": 475492,
+  "sha256": "9624805ad60e64d52c7de1263c8e9323a33cca4ed31a5265bbb6a795eef829cd",
   "history": [
+    {
+      "version": "0.16.0",
+      "date": "2026-12-20",
+      "title": "Piráti a rizikové zóny",
+      "changes": [
+        "V hraničních soustavách (Mrazivý sever) občas a v nebezpečných (Rudý okraj) často přepadávají lodě piráti. Přiletí, krouží kolem lodi a střílí, pak ukradnou část nákladu a poškodí trup. V Rudém okraji můžou rozbitou loď i zničit.",
+        "Eskorta: novou loď Eskorta koupíš v loděnici a pravým tlačítkem na jinou loď jí dáš rozkaz Doprovázet. Letí s ní, kotví s ní a piráty sestřelí (za každého je odměna).",
+        "Na každé stanici si můžeš najmout doprovod na jednu cestu a opravit poškozený trup. Poškozená loď kouří a letí pomaleji.",
+        "Pirátská doupata v Rudém okraji a na Ledopádu, varování o pirátech v panelu lodi a na mapě galaxie.",
+        "Automatické lodě se rizikovým soustavám bez eskorty vyhýbají a samy se opraví. AI korporace s piráty počítají a taky o lodě přicházejí.",
+        "Když vedeš žebříček, soupeři si na tebe občas najmou piráty."
+      ]
+    },
     {
       "version": "0.15.3",
       "date": "2026-12-20",
