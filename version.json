@@ -1,20 +1,17 @@
 {
-  "version": "0.20.0",
+  "version": "0.20.1",
   "pck": "game.pck",
-  "size": 764196,
-  "sha256": "6f26fa65d2ad68c1b6391862a7442aeb4f533181cc8160464a2301abbb481220",
+  "size": 762164,
+  "sha256": "502bee5c26bff72567d665548d7d3c8d53219d06a72009e54d0991eb6cedee23",
   "history": [
     {
-      "version": "0.20.0",
+      "version": "0.20.1",
       "date": "2026-12-20",
-      "title": "Dokování a odlišení lodí",
+      "title": "Tvoje loď",
       "changes": [
-        "Nové dokování: kamera přiletí k lodi, objeví se filmové pruhy a postup přistání, úchyty cvaknou a menu stanice se rozevře přes celou obrazovku.",
-        "Menu stanice má záložky Trh, Služby, Loděnice a Personál (u vlastní stanice Stanice), vpravo krouží kamera kolem stanice a vidíš svou loď, palivo a náklad.",
-        "Tlačítko Oddokovat spustí animaci odletu a kamera se vrátí do vesmíru. Minimalizovat (nebo Esc) schová menu do štítku dole, kliknutím ho zase otevřeš.",
-        "Tvoje lodě poznáš na první pohled: pod lodí svítí otáčející se kruh v barvě tvé korporace a mají větší značku ▲, cizí lodě mají menší tlumenou značku ◇.",
-        "Flotila a přehled mají u tvých lodí pruh v barvě korporace; dlouhá jména už nepřetékají přes rámeček.",
-        "Nový krok výuky: Menu stanice."
+        "Loď, kterou pilotuješ ty, má před zkratkou korporace zlatou hvězdu ★. Kruh pod loděmi a výrazné značení ostatních lodí jsou pryč.",
+        "Ve flotile a v přehledu má tvoje loď zlatý pruh a značku ▲. Ostatní lodě vypadají jako dřív.",
+        "Dlouhá jména lodí ve flotile a v přehledu se zkrátí třemi tečkami a nepřetékají přes rámeček."
       ]
     }
   ]
