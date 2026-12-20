@@ -1,21 +1,17 @@
 {
-  "version": "0.24.0",
+  "version": "0.25.0",
   "pck": "game.pck",
-  "size": 929056,
-  "sha256": "9299b8c584d9b1099d59aea81ce2806dec8a0f035ba8169ac6875bb153d67408",
+  "size": 943060,
+  "sha256": "e65ce307019cd7dffb29db74f501a46c31c6c8e2930772c21db2dac8c0262157",
   "history": [
     {
-      "version": "0.24.0",
+      "version": "0.25.0",
       "date": "2026-12-20",
-      "title": "Přehlednější ovládání a Nastavení",
+      "title": "Výběr stanice, úsporné eskorty, bezpečné oblasti",
       "changes": [
-        "U výběru i v nabídce pravého tlačítka je napsáno, které lodi rozkaz dáváš („Rozkaz pro: …“). Panel vlevo dole je teď Ovládaná loď a má tlačítka Prodat náklad, Zastavit, Kamera a Flotila.",
-        "Obchod na stanici: nákup po 10 t, polovině nebo celém nákladu a u prodeje je vidět tržba a zisk proti nákupní ceně.",
-        "Záznam událostí jde rozbalit do historie posledních 50 zpráv; běžné hlášky jsou tlumené, důležité svítí.",
-        "Důležité události (piráti, hotová stanice, došlo palivo, loď bez pilota) vyskočí jako upozornění s tlačítkem Ukázat.",
-        "Popisky ve vesmíru i na mapě soustavy se nepřekrývají, neprosvítají přes horní lištu a štítek tvé lodi je nad trupem.",
-        "Menu → Nastavení: hlasitost, celá obrazovka (F11), velikost rozhraní pro velké monitory a pixelový vzhled. V menu přibylo Ukončit hru.",
-        "Bublinové nápovědy na horní liště (co je Hodnota a Dluh, kde splatit), delší Přehled, když nesvítí výuka."
+        "Těžba do vlastní stanice: když máš víc stanic, vyskočí okno, kam má loď náklad vozit (s místem a vzdáleností). Plná stanice = náklad jede do nejbližší vhodné.",
+        "Eskorty při doprovodu spotřebují jen asi třetinu paliva. Pod 25 % nádrže samy odletí natankovat a pak se vrátí k doprovázené lodi.",
+        "Velitelství flotily: u každé lodi nastavíš Oblast působení. „Jen bezpečné“ = automatika létá jen do chráněných soustav, „Smí i do rizikových“ = i tam, kde hrozí piráti."
       ]
     }
   ]
