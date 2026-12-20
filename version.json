@@ -1,9 +1,18 @@
 {
-  "version": "0.15.2",
+  "version": "0.15.3",
   "pck": "game.pck",
-  "size": 365300,
-  "sha256": "8c6ea2a8e7fdf5a614d5601a6e74dd216450e408bb440e84ca1169a3680fd462",
+  "size": 367492,
+  "sha256": "9c90f275ac11ae08c96124d13f0fa35527ed591f49a8f851939edcb56bd35766",
   "history": [
+    {
+      "version": "0.15.3",
+      "date": "2026-12-20",
+      "title": "Rozkazy přímo ze skeneru",
+      "changes": [
+        "V tržním skeneru můžeš vybrané lodi rovnou dát rozkaz: u pole Těžit nebo Auto (automatická těžba), u obchodu Leť (na stanici, kde se zboží nakupuje). Loď si cestu najde sama, i přes brány.",
+        "Víc zpráv z trhu naráz se řadí pod sebe místo přes sebe."
+      ]
+    },
     {
       "version": "0.15.2",
       "date": "2026-12-20",
