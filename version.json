@@ -1,20 +1,20 @@
 {
-  "version": "0.21.0",
+  "version": "0.22.0",
   "pck": "game.pck",
-  "size": 795076,
-  "sha256": "78597f039988f2a9e2ca8483b05089ea7e43b3210d5dcfd9d3acb6c124afcc39",
+  "size": 858980,
+  "sha256": "2755d72405aa33335f782fdeb772e38aeea6fa178667cd0af3e617a09d82927d",
   "history": [
     {
-      "version": "0.21.0",
+      "version": "0.22.0",
       "date": "2026-12-20",
-      "title": "Ocel staví lodě",
+      "title": "Velitelství flotily",
       "changes": [
-        "Lodě se stavějí z oceli, křemíku a iridia. Cena v loděnici = práce + materiál, takže když zdraží ocel, zdraží i lodě.",
-        "Nové vylepšení stanice Montážní dok lodí: skluz s jeřáby. V záložce Loděnice na své stanici založíš stavbu lodi a práce stojí jen asi 60 % ceny loděnice.",
-        "Huť dá do doku vlastní ocel sama. Zbytek dovezou tvé lodě, dodávka, nebo nové tlačítko Svézt z vlastních stanic.",
-        "Svézt z vlastních stanic: tvoje nákladní raketoplány přivezou materiál z jiných tvých stanic skoro zadarmo. Funguje i pro staveniště a vylepšení.",
-        "Na skluzu vidíš hologram lodi, který se plní materiálem, drony pak díl po dílu svaří trup a hotová loď se zvedne, zapne motory a doletí do flotily.",
-        "Nový krok výuky: Ocel staví lodě."
+        "Nové Velitelství flotily (klávesa F nebo ikona Flotila vlevo): všechny lodě v jedné tabulce, rozdělené do skupin, s rozkazem, polohou, nákladem, palivem a trupem.",
+        "Zaškrtni jednu nebo víc lodí (Ctrl/Shift + klik, Ctrl+A) a dej jim rozkaz najednou: Těžit surovinu, Navážet materiál na stavbu, Doprovázet, Prodat náklad, Zastavit.",
+        "Těžit surovinu: lodě samy najdou nejlepší pole, a když se vytěží, přesunou se jinam. U stavby vidíš, co kde koupit a co nikde není.",
+        "Ve vesmíru vybereš víc lodí tažením myši nebo Shift + klikem. Pravé tlačítko pak dá rozkaz všem vybraným.",
+        "Skupiny jako v RTS: Ctrl + 1–9 uloží výběr, číslo ho vybere, dvakrát rychle ukáže kameru. Štítky skupin jsou vlevo nahoře.",
+        "Uklizená obrazovka: Trh, Korporace, Mapa, Přehled, Nápověda a Menu jsou v panelu ikon vlevo. Kamera k lodi je teď na klávese C."
       ]
     }
   ]
