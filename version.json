@@ -1,16 +1,17 @@
 {
-  "version": "0.16.1",
+  "version": "0.16.2",
   "pck": "game.pck",
-  "size": 476948,
-  "sha256": "5aa43449deb096d60c012b34257eeb3c8643149d54696a1c0cbb942def203130",
+  "size": 478612,
+  "sha256": "e69ca7c068310a95bd65c3ddc0beaa414a7032799cfabba8be820fd9e5b09358",
   "history": [
     {
-      "version": "0.16.1",
+      "version": "0.16.2",
       "date": "2026-12-20",
-      "title": "Piráti, eskorty a oprava aktualizace",
+      "title": "Soupeři začínají jako ty",
       "changes": [
-        "Novinky z 0.16.0: piráti v Mrazivém severu a Rudém okraji, eskorty, najatý doprovod a opravy trupu. Podrobnosti najdeš po aktualizaci v Menu.",
-        "Oprava: okno s aktualizací je teď vždy celé vidět. Tlačítko je nahoře a seznam novinek se dá posouvat."
+        "AI korporace startují ze stejného bodu jako ty: 5 000 kr., dluh 20 000 kr. a jedna Stará kocábka.",
+        "Každá se pak vyvíjí po svém: nejdřív si našetří na Těžaře, splatí dluh a teprve potom kupuje další lodě. O každém kroku přijde zpráva z trhu.",
+        "Platí pro novou hru. V rozehrané hře si korporace nechají, co už mají."
       ]
     }
   ]
