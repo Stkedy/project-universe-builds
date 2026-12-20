@@ -1,21 +1,21 @@
 {
-  "version": "0.23.0",
+  "version": "0.24.0",
   "pck": "game.pck",
-  "size": 916148,
-  "sha256": "0f64c0aed8281e8091121f9bb4587487c1edaa467003246d70b25e697d3dd292",
+  "size": 929056,
+  "sha256": "9299b8c584d9b1099d59aea81ce2806dec8a0f035ba8169ac6875bb153d67408",
   "history": [
     {
-      "version": "0.23.0",
+      "version": "0.24.0",
       "date": "2026-12-20",
-      "title": "Mapa galaxie s rozkazy",
+      "title": "Přehlednější ovládání a Nastavení",
       "changes": [
-        "Mapa galaxie (M) teď umí velet jako v X4: vlevo seznam lodí a skupin, pravým tlačítkem rozkazy pro vybrané lodě (letět, těžit, zakotvit, zásobovat, prozkoumat).",
-        "Při najetí na soustavu se od vybraných lodí nakreslí zlatá trasa přes brány s dobou letu a varováním, když vede nebezpečnou soustavou bez eskorty.",
-        "Klik na soustavu ji plynule přiblíží: stanice, těžební pole a brány, rozkaz jde dát přímo na konkrétní místo, dvojklik pošle lodě do prázdna.",
-        "Trasy všech lodí s rozkazem jsou vidět, barevně podle činnosti. Vrstvy Trasy, Ceny (výkupní ceny zboží v soustavách), Piráti a Soupeři (se Skenerem).",
-        "Animace: mapa se otevře výletem kamery ze soustavy, potvrzený rozkaz rozsvítí trasu a v cíli se rozběhne vlna s jiskrami.",
-        "Oprava: těžební loď, která zásobuje vlastní stanici, surovinu natěží sama a nekupuje ji.",
-        "Nový krok výuky: Rozkazy z mapy galaxie."
+        "U výběru i v nabídce pravého tlačítka je napsáno, které lodi rozkaz dáváš („Rozkaz pro: …“). Panel vlevo dole je teď Ovládaná loď a má tlačítka Prodat náklad, Zastavit, Kamera a Flotila.",
+        "Obchod na stanici: nákup po 10 t, polovině nebo celém nákladu a u prodeje je vidět tržba a zisk proti nákupní ceně.",
+        "Záznam událostí jde rozbalit do historie posledních 50 zpráv; běžné hlášky jsou tlumené, důležité svítí.",
+        "Důležité události (piráti, hotová stanice, došlo palivo, loď bez pilota) vyskočí jako upozornění s tlačítkem Ukázat.",
+        "Popisky ve vesmíru i na mapě soustavy se nepřekrývají, neprosvítají přes horní lištu a štítek tvé lodi je nad trupem.",
+        "Menu → Nastavení: hlasitost, celá obrazovka (F11), velikost rozhraní pro velké monitory a pixelový vzhled. V menu přibylo Ukončit hru.",
+        "Bublinové nápovědy na horní liště (co je Hodnota a Dluh, kde splatit), delší Přehled, když nesvítí výuka."
       ]
     }
   ]
