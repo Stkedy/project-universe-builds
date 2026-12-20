@@ -1,18 +1,18 @@
 {
-  "version": "0.26.0",
+  "version": "0.27.0",
   "pck": "game.pck",
-  "size": 950660,
-  "sha256": "8683c7b5e578ff325f2bab4a91772def4f2b0525e45722d37ef6615dcc84192d",
+  "size": 956564,
+  "sha256": "0646aca68ae693912ff8e2927447087a360cf425b638632f831a810aaa21ac2f",
   "history": [
     {
-      "version": "0.26.0",
+      "version": "0.27.0",
       "date": "2026-12-20",
-      "title": "Soupeři stavějí stanice",
+      "title": "Větší soustavy",
       "changes": [
-        "AI korporace si stavějí vlastní stanice: Helix těžební základny a hutě, Kryos rafinerie, Nova to, co nejvíc vynáší. Staví, až nemají dluh a mají aspoň 2 lodě.",
-        "Jejich stavba vypadá jako tvoje: staveniště v barvě korporace, dodávky materiálu, drony a záblesk po dokončení. U hotových stanic můžeš obchodovat.",
-        "Staveniště soupeře vykupuje ocel a iridium za 115 % průměrné ceny, takže si můžeš přivydělat.",
-        "Limit: v soustavě nejvýš 6 stanic korporací. Poslední místa jsou rezervovaná pro ty, kdo tam ještě nemají stanici, takže na první stanici máš místo vždycky. Obsazená místa ukazuje přiblížená mapa soustavy."
+        "Soustavy jsou dvaapůlkrát větší: stanice, pole asteroidů i brány mají kolem sebe víc místa a pole jsou o kus větší.",
+        "Lodě na dlouhých letech přejdou na cestovní rychlost se světelným ohonem, takže lety trvají zhruba jako dřív.",
+        "Kamera jde oddálit víc. Při velkém oddálení zůstanou jen jména míst, stavové řádky a značky lodí zmizí.",
+        "Uložené hry se samy přepočtou na nové rozměry."
       ]
     }
   ]
