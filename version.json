@@ -1,17 +1,19 @@
 {
-  "version": "0.16.2",
+  "version": "0.17.0",
   "pck": "game.pck",
-  "size": 478612,
-  "sha256": "e69ca7c068310a95bd65c3ddc0beaa414a7032799cfabba8be820fd9e5b09358",
+  "size": 504520,
+  "sha256": "de33ae7220a530637927ba5d63581b6c8cdd119bf491dc6dd56553e463ffd981",
   "history": [
     {
-      "version": "0.16.2",
+      "version": "0.17.0",
       "date": "2026-12-20",
-      "title": "Soupeři začínají jako ty",
+      "title": "Přehled vpravo",
       "changes": [
-        "AI korporace startují ze stejného bodu jako ty: 5 000 kr., dluh 20 000 kr. a jedna Stará kocábka.",
-        "Každá se pak vyvíjí po svém: nejdřív si našetří na Těžaře, splatí dluh a teprve potom kupuje další lodě. O každém kroku přijde zpráva z trhu.",
-        "Platí pro novou hru. V rozehrané hře si korporace nechají, co už mají."
+        "Nový sloupec Přehled u pravého okraje: tvoje lodě, stanice, těžební pole, brány, cizí lodě a pirátská doupata v soustavě, kterou se díváš. Přepínačem Region uvidíš celý region, filtrem jen stanice, těžbu nebo lodě.",
+        "Kliknutím vybereš, dvojklikem na objekt najede kamera, pravým tlačítkem dáš rozkaz (Zakotvit, Zahájit těžbu, Ukázat kamerou…). Po najetí myší vede k objektu světelná čára.",
+        "Živé ikony: lodě se natáčejí podle směru letu, pole jiskří, když se na nich těží, přepadená loď bliká rudě. Řádky se plynule přeřazují podle vzdálenosti.",
+        "Klávesa O přehled schová a zase ukáže. Na stanici a u skeneru přehled sám uhne.",
+        "Opraveno: najetí myší na stanici občas hlásilo chybu a popisky se nezvětšovaly."
       ]
     }
   ]
