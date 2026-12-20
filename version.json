@@ -1,19 +1,20 @@
 {
-  "version": "0.19.0",
+  "version": "0.20.0",
   "pck": "game.pck",
-  "size": 657772,
-  "sha256": "84ba6bc20ec3ef2c3ca28e6975c0a92bf468b82fe05c0e30e1a21d0024e345be",
+  "size": 764196,
+  "sha256": "6f26fa65d2ad68c1b6391862a7442aeb4f533181cc8160464a2301abbb481220",
   "history": [
     {
-      "version": "0.19.0",
+      "version": "0.20.0",
       "date": "2026-12-20",
-      "title": "Obchod a vylepšení stanic",
+      "title": "Dokování a odlišení lodí",
       "changes": [
-        "Kredity mají vlastní znak: ¢.",
-        "Automatická těžba: v menu pole vybereš Těžit automaticky (prodávat nejdráž), nebo Těžit automaticky do vlastní stanice, kde se surovina zpracuje. Přepnout jde i v menu lodi.",
-        "Panel vlastní stanice má záložky Provoz, Obchod a Vylepšení. V Obchodu zvolíš vlastní ceny (vyšší výkupní cena přiláká víc dodavatelů), ceny podle trhu jako u stanic AI, nebo Jen moje lodě.",
-        "Vylepšení stanice za kredity a materiál, každé ve dvou úrovních: rychlejší výroba, větší sklad, opravárenský dok (opravy levněji až zdarma) a obranné věže (piráti se okolí stanice vyhýbají, na 2. úrovni štít). Drony nový modul smontují přímo na stanici.",
-        "Výuka má nový krok o obchodu a vylepšení stanic."
+        "Nové dokování: kamera přiletí k lodi, objeví se filmové pruhy a postup přistání, úchyty cvaknou a menu stanice se rozevře přes celou obrazovku.",
+        "Menu stanice má záložky Trh, Služby, Loděnice a Personál (u vlastní stanice Stanice), vpravo krouží kamera kolem stanice a vidíš svou loď, palivo a náklad.",
+        "Tlačítko Oddokovat spustí animaci odletu a kamera se vrátí do vesmíru. Minimalizovat (nebo Esc) schová menu do štítku dole, kliknutím ho zase otevřeš.",
+        "Tvoje lodě poznáš na první pohled: pod lodí svítí otáčející se kruh v barvě tvé korporace a mají větší značku ▲, cizí lodě mají menší tlumenou značku ◇.",
+        "Flotila a přehled mají u tvých lodí pruh v barvě korporace; dlouhá jména už nepřetékají přes rámeček.",
+        "Nový krok výuky: Menu stanice."
       ]
     }
   ]
