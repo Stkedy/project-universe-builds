@@ -1,20 +1,21 @@
 {
-  "version": "0.22.0",
+  "version": "0.23.0",
   "pck": "game.pck",
-  "size": 858980,
-  "sha256": "2755d72405aa33335f782fdeb772e38aeea6fa178667cd0af3e617a09d82927d",
+  "size": 916148,
+  "sha256": "0f64c0aed8281e8091121f9bb4587487c1edaa467003246d70b25e697d3dd292",
   "history": [
     {
-      "version": "0.22.0",
+      "version": "0.23.0",
       "date": "2026-12-20",
-      "title": "Velitelství flotily",
+      "title": "Mapa galaxie s rozkazy",
       "changes": [
-        "Nové Velitelství flotily (klávesa F nebo ikona Flotila vlevo): všechny lodě v jedné tabulce, rozdělené do skupin, s rozkazem, polohou, nákladem, palivem a trupem.",
-        "Zaškrtni jednu nebo víc lodí (Ctrl/Shift + klik, Ctrl+A) a dej jim rozkaz najednou: Těžit surovinu, Navážet materiál na stavbu, Doprovázet, Prodat náklad, Zastavit.",
-        "Těžit surovinu: lodě samy najdou nejlepší pole, a když se vytěží, přesunou se jinam. U stavby vidíš, co kde koupit a co nikde není.",
-        "Ve vesmíru vybereš víc lodí tažením myši nebo Shift + klikem. Pravé tlačítko pak dá rozkaz všem vybraným.",
-        "Skupiny jako v RTS: Ctrl + 1–9 uloží výběr, číslo ho vybere, dvakrát rychle ukáže kameru. Štítky skupin jsou vlevo nahoře.",
-        "Uklizená obrazovka: Trh, Korporace, Mapa, Přehled, Nápověda a Menu jsou v panelu ikon vlevo. Kamera k lodi je teď na klávese C."
+        "Mapa galaxie (M) teď umí velet jako v X4: vlevo seznam lodí a skupin, pravým tlačítkem rozkazy pro vybrané lodě (letět, těžit, zakotvit, zásobovat, prozkoumat).",
+        "Při najetí na soustavu se od vybraných lodí nakreslí zlatá trasa přes brány s dobou letu a varováním, když vede nebezpečnou soustavou bez eskorty.",
+        "Klik na soustavu ji plynule přiblíží: stanice, těžební pole a brány, rozkaz jde dát přímo na konkrétní místo, dvojklik pošle lodě do prázdna.",
+        "Trasy všech lodí s rozkazem jsou vidět, barevně podle činnosti. Vrstvy Trasy, Ceny (výkupní ceny zboží v soustavách), Piráti a Soupeři (se Skenerem).",
+        "Animace: mapa se otevře výletem kamery ze soustavy, potvrzený rozkaz rozsvítí trasu a v cíli se rozběhne vlna s jiskrami.",
+        "Oprava: těžební loď, která zásobuje vlastní stanici, surovinu natěží sama a nekupuje ji.",
+        "Nový krok výuky: Rozkazy z mapy galaxie."
       ]
     }
   ]
