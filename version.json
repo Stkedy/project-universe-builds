@@ -1,19 +1,19 @@
 {
-  "version": "0.17.0",
+  "version": "0.18.0",
   "pck": "game.pck",
-  "size": 504520,
-  "sha256": "de33ae7220a530637927ba5d63581b6c8cdd119bf491dc6dd56553e463ffd981",
+  "size": 623228,
+  "sha256": "c07da649d320d4714dc97a8fe85f3823cba3a701dd85d995d41164b0fae400ee",
   "history": [
     {
-      "version": "0.17.0",
+      "version": "0.18.0",
       "date": "2026-12-20",
-      "title": "Přehled vpravo",
+      "title": "Vlastní stanice a výroba",
       "changes": [
-        "Nový sloupec Přehled u pravého okraje: tvoje lodě, stanice, těžební pole, brány, cizí lodě a pirátská doupata v soustavě, kterou se díváš. Přepínačem Region uvidíš celý region, filtrem jen stanice, těžbu nebo lodě.",
-        "Kliknutím vybereš, dvojklikem na objekt najede kamera, pravým tlačítkem dáš rozkaz (Zakotvit, Zahájit těžbu, Ukázat kamerou…). Po najetí myší vede k objektu světelná čára.",
-        "Živé ikony: lodě se natáčejí podle směru letu, pole jiskří, když se na nich těží, přepadená loď bliká rudě. Řádky se plynule přeřazují podle vzdálenosti.",
-        "Klávesa O přehled schová a zase ukáže. Na stanici a u skeneru přehled sám uhne.",
-        "Opraveno: najetí myší na stanici občas hlásilo chybu a popisky se nezvětšovaly."
+        "Postav si vlastní stanici: pravým tlačítkem do volného prostoru → Postavit stanici zde. Na výběr je Huť (3 t rudy → 1 t oceli), Rafinerie paliva (2 t ledu → 1 t paliva) a Těžební základna u pole.",
+        "Po zaplacení licence vznikne staveniště s hologramem budoucí stanice. Dovez ocel a iridium (nebo materiál objednej, raketoplány ho přivezou) a stavební drony stanici díl po dílu svaří.",
+        "Hotová stanice vyrábí sama: civilní dodavatelé přiváží suroviny, obchodníci odkupují výrobky a ty vyděláváš, i když nikam neletíš. Výrobky přeletují do skladu, raketoplány přilétají a odlétají.",
+        "Rozkaz Zásobovat tuto stanici: loď sama vozí suroviny nebo materiál a výrobky prodá tam, kde se nejvíc vyplatí. Do vlastní stanice vykládáš a nakládáš zdarma.",
+        "Panel tvé stanice ukazuje sklad, výrobu a včerejší zisk. Stanice se počítají do hodnoty korporace."
       ]
     }
   ]
