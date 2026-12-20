@@ -1,19 +1,19 @@
 {
-  "version": "0.18.0",
+  "version": "0.19.0",
   "pck": "game.pck",
-  "size": 623228,
-  "sha256": "c07da649d320d4714dc97a8fe85f3823cba3a701dd85d995d41164b0fae400ee",
+  "size": 657772,
+  "sha256": "84ba6bc20ec3ef2c3ca28e6975c0a92bf468b82fe05c0e30e1a21d0024e345be",
   "history": [
     {
-      "version": "0.18.0",
+      "version": "0.19.0",
       "date": "2026-12-20",
-      "title": "Vlastní stanice a výroba",
+      "title": "Obchod a vylepšení stanic",
       "changes": [
-        "Postav si vlastní stanici: pravým tlačítkem do volného prostoru → Postavit stanici zde. Na výběr je Huť (3 t rudy → 1 t oceli), Rafinerie paliva (2 t ledu → 1 t paliva) a Těžební základna u pole.",
-        "Po zaplacení licence vznikne staveniště s hologramem budoucí stanice. Dovez ocel a iridium (nebo materiál objednej, raketoplány ho přivezou) a stavební drony stanici díl po dílu svaří.",
-        "Hotová stanice vyrábí sama: civilní dodavatelé přiváží suroviny, obchodníci odkupují výrobky a ty vyděláváš, i když nikam neletíš. Výrobky přeletují do skladu, raketoplány přilétají a odlétají.",
-        "Rozkaz Zásobovat tuto stanici: loď sama vozí suroviny nebo materiál a výrobky prodá tam, kde se nejvíc vyplatí. Do vlastní stanice vykládáš a nakládáš zdarma.",
-        "Panel tvé stanice ukazuje sklad, výrobu a včerejší zisk. Stanice se počítají do hodnoty korporace."
+        "Kredity mají vlastní znak: ¢.",
+        "Automatická těžba: v menu pole vybereš Těžit automaticky (prodávat nejdráž), nebo Těžit automaticky do vlastní stanice, kde se surovina zpracuje. Přepnout jde i v menu lodi.",
+        "Panel vlastní stanice má záložky Provoz, Obchod a Vylepšení. V Obchodu zvolíš vlastní ceny (vyšší výkupní cena přiláká víc dodavatelů), ceny podle trhu jako u stanic AI, nebo Jen moje lodě.",
+        "Vylepšení stanice za kredity a materiál, každé ve dvou úrovních: rychlejší výroba, větší sklad, opravárenský dok (opravy levněji až zdarma) a obranné věže (piráti se okolí stanice vyhýbají, na 2. úrovni štít). Drony nový modul smontují přímo na stanici.",
+        "Výuka má nový krok o obchodu a vylepšení stanic."
       ]
     }
   ]
