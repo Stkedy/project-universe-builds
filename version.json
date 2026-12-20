@@ -1,17 +1,18 @@
 {
-  "version": "0.25.0",
+  "version": "0.26.0",
   "pck": "game.pck",
-  "size": 943060,
-  "sha256": "e65ce307019cd7dffb29db74f501a46c31c6c8e2930772c21db2dac8c0262157",
+  "size": 950660,
+  "sha256": "8683c7b5e578ff325f2bab4a91772def4f2b0525e45722d37ef6615dcc84192d",
   "history": [
     {
-      "version": "0.25.0",
+      "version": "0.26.0",
       "date": "2026-12-20",
-      "title": "Výběr stanice, úsporné eskorty, bezpečné oblasti",
+      "title": "Soupeři stavějí stanice",
       "changes": [
-        "Těžba do vlastní stanice: když máš víc stanic, vyskočí okno, kam má loď náklad vozit (s místem a vzdáleností). Plná stanice = náklad jede do nejbližší vhodné.",
-        "Eskorty při doprovodu spotřebují jen asi třetinu paliva. Pod 25 % nádrže samy odletí natankovat a pak se vrátí k doprovázené lodi.",
-        "Velitelství flotily: u každé lodi nastavíš Oblast působení. „Jen bezpečné“ = automatika létá jen do chráněných soustav, „Smí i do rizikových“ = i tam, kde hrozí piráti."
+        "AI korporace si stavějí vlastní stanice: Helix těžební základny a hutě, Kryos rafinerie, Nova to, co nejvíc vynáší. Staví, až nemají dluh a mají aspoň 2 lodě.",
+        "Jejich stavba vypadá jako tvoje: staveniště v barvě korporace, dodávky materiálu, drony a záblesk po dokončení. U hotových stanic můžeš obchodovat.",
+        "Staveniště soupeře vykupuje ocel a iridium za 115 % průměrné ceny, takže si můžeš přivydělat.",
+        "Limit: v soustavě nejvýš 6 stanic korporací. Poslední místa jsou rezervovaná pro ty, kdo tam ještě nemají stanici, takže na první stanici máš místo vždycky. Obsazená místa ukazuje přiblížená mapa soustavy."
       ]
     }
   ]
